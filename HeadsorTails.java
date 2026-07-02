@@ -48,13 +48,15 @@ public class HeadsorTails {
         if(heads > tails){
 
         System.out.println(
-            "You won!");
+            name
+            + " won!");
 
     }
         else{
 
-            System.out.println(
-            "You lost!");
+        System.out.println(
+            name
+            + " lost!");
 
     }
 
